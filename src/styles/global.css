@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface:                  #13131b;
+  --color-surface-container-lowest: #0d0d15;
+  --color-surface-container-low:    #1b1b23;
+  --color-surface-container:        #1f1f27;
+  --color-surface-container-high:   #292932;
+  --color-surface-container-highest:#34343d;
+  --color-surface-variant:          #34343d;
+  --color-on-surface:               #e4e1ed;
+  --color-on-surface-variant:       #9a8fa8;
+  --color-primary:                  #ffb77f;
+  --color-primary-container:        #ff8a00;
+  --color-on-primary:               #4e2600;
+  --color-tertiary:                 #00daf3;
+  --color-secondary:                #ffe48e;
+  --color-on-secondary:             #3b2f00;
+  --color-outline-variant:          #564334;
+
+  --font-headline: "Epilogue", sans-serif;
+  --font-body:     "Be Vietnam Pro", sans-serif;
+  --font-label:    "Inter", sans-serif;
+}
